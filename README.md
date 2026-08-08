@@ -61,9 +61,7 @@ decepticon           # Start everything: terminal CLI + web dashboard at http://
 
 ## 💖 Support Decepticon
 
-[![Sponsor](https://img.shields.io/badge/Sponsor-Decepticon-red?style=for-the-badge&logo=github)](https://github.com/sponsors/PurpleCHOIms)
-
-We're building Decepticon toward an **Offensive Vaccine** for the AI-driven threat landscape. If you believe in autonomous red teaming as a path to stronger defense, consider supporting the project.
+I Build Decepticon toward an **Offensive Vaccine** for the AI-driven threat landscape. If you believe in autonomous red teaming as a path to stronger defense, consider supporting the project.
 
 ---
 
@@ -173,9 +171,9 @@ make dev      # Backend hot-reload (compose watch) — daily dev loop
 
 ---
 
-## Community
+## CONTACT
 
-Join the [Discord](https://discord.gg/TZUYsZgrRG) — ask questions, share engagement logs, discuss techniques.
+contact me on [linkedin](https://discord.gg/TZUYsZgrRG) — ask questions, share engagement logs, discuss techniques.
 
 ---
 
