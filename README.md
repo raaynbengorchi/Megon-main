@@ -183,12 +183,6 @@ Do not use this project on any system or network without explicit written author
 
 ---
 
-## License
-
-[Apache-2.0](LICENSE)
-
----
-
 <div align="center">
   <img src="assets/main.png" alt="Decepticon">
 </div>
